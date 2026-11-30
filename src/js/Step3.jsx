@@ -6,7 +6,7 @@ import PropTypes from 'prop-types';
 export default function Step3({ currentPlayer, currentRoom, socket }) {
 	const now = () => new Date().getTime();
 	const [loading, setLoading] = useState(false);
-	const [deadline] = useState(currentRoom.deadline); // eslint-disable-line react/hook-use-state
+	const [deadline] = useState(currentRoom.deadline);
 	const calculateRemainingSeconds = () => Math.round((deadline - now()) / 1000);
 	const [remainingSeconds, setRemainingSeconds] = useState(calculateRemainingSeconds());
 	const isActive = isActivePlayer(currentRoom, currentPlayer);

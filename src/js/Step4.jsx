@@ -7,7 +7,7 @@ export default function Step4({ currentPlayer, currentRoom, socket }) {
 	const [loading, setLoading] = useState(false);
 	const activePlayer = getActivePlayer(currentRoom);
 	const isActive = isActivePlayer(currentRoom, currentPlayer);
-	const [comment] = useState(() => { // eslint-disable-line react/hook-use-state
+	const [comment] = useState(() => {
 		let comments;
 		if (currentRoom.wasCorrect) {
 			comments = ['Nice one!', 'Awesome!', 'Good job, team!'];
